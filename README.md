@@ -20,7 +20,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 - Lanqiao Cup Python: **Provincial First Prize · National First Prize**
 - Focus: **AI Agent / Python SDK / backend engineering / applied AI**
 - **Three first-author manuscripts** currently under anonymous review
-- **12 external technical pull requests merged** across **OpenAI Agents SDK, PyGithub, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
+- **14 external technical pull requests merged** across **OpenAI Agents SDK, PyGithub, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
 - Open to **AI engineering, Python backend, and software engineering internships**
 
 ## Open Source Contributions
@@ -36,6 +36,8 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | [isort #2690](https://github.com/PyCQA/isort/pull/2690) | Fixed Windows skip-path matching while retaining drive identity and native POSIX paths, incorporating the maintainer's literal-backslash fix and review refinements. |
 | [isort #2683](https://github.com/PyCQA/isort/pull/2683) | Preserved CRLF blank lines during float-to-top preprocessing and fixed false-positive `--check` failures, with regression coverage. |
 | [Pydash #351](https://github.com/dgilland/pydash/pull/351) | Fixed single-array intersection deduplication while honoring custom comparison rules and preserving the first representative; added 29 regression/control cases. |
+| [Pydash #507](https://github.com/dgilland/pydash/pull/507) | Kept saved chain method calls independent so later calls cannot overwrite the arguments of earlier lazy chains; added regression tests for positional/keyword calls, downstream chains, and rebinding. |
+| [Pydash #508](https://github.com/dgilland/pydash/pull/508) | Made `to_list` return mapping values consistently for `UserDict`, `MappingProxyType`, and `ChainMap`; updated direct/chained types, documentation, and runtime/type regressions. |
 | [Hutool #4321](https://github.com/chinabugotech/hutool/pull/4321) | Fixed CSV comment handling with CRLF line endings, preserving original line numbers and header/range behavior; added 17 passing regression cases. |
 | [PR-Agent #2636](https://github.com/The-PR-Agent/pr-agent/pull/2636) | Closed a long-standing GitLab documentation gap by clarifying pipeline/webhook behavior and dependency-bot filtering workflows. |
 | [charset-normalizer #794](https://github.com/jawah/charset_normalizer/pull/794) | Restored source and wheel builds with setuptools 84.x; verified packaging, tests, lint, and coverage. |
@@ -46,10 +48,10 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 
 | Project | Current status | Contribution |
 | --- | --- | --- |
-| [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA pending** | Reported missing browser elements as action errors and added real-browser regression tests. |
-| [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Gerrit review pending** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
+| [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
+| [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> Status snapshot: **2026-11-19**. Merged and in-review contributions are separated deliberately. Closed, superseded, or duplicate work is excluded from the public portfolio.
+> Status snapshot: **2026-11-29**. Merged and in-review contributions are separated deliberately. Closed, superseded, or duplicate work is excluded from the public portfolio.
 
 ## Selected Engineering & Research Work
 
