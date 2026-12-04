@@ -20,7 +20,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 - Lanqiao Cup Python: **Provincial First Prize · National First Prize**
 - Focus: **AI Agent / Python SDK / backend engineering / applied AI**
 - **Three first-author manuscripts** currently under anonymous review
-- **16 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
+- **18 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
 - Open to **AI engineering, Python backend, and software engineering internships**
 
 ## Open Source Contributions
@@ -33,6 +33,8 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | [Alibaba Cloud DashScope #260](https://github.com/dashscope/dashscope-sdk-python/pull/260) | Rejected non-finite Retry-After delays in synchronous, asynchronous, and streaming-handshake retries; preserved valid-header fallback and backoff behavior, with 20 new regression cases. |
 | [PyGithub #3571](https://github.com/PyGithub/PyGithub/pull/3571) | Fixed installation repository listing with GitHub App user authentication, preserving installation-token behavior; added offline replay coverage for pagination and Enterprise-style URLs. |
 | [fsspec #2219](https://github.com/fsspec/filesystem_spec/pull/2219) | Fixed exclusive-end and EOF bounds in the memory-mapped read cache, preventing nonexistent cached blocks and empty/inverted backend ranges; added 42 regression/control cases. |
+| [fsspec #2194](https://github.com/fsspec/filesystem_spec/pull/2194) | Added independent cursors and access modes over shared memory-file buffers, enforcing read-only access while retaining live updates and transaction isolation; covered concurrent I/O, pickling, and exported-buffer compatibility through review. |
+| [fsspec #2547](https://github.com/fsspec/filesystem_spec/pull/2547) | Preserved encoding, error handling, and newline options in cached batch reads, and closed earlier readers when a later open failed; added regressions for cold/warm caches, text options, and partial-open cleanup. |
 | [AnyIO #1279](https://github.com/agronholm/anyio/pull/1279) | Fixed a worker-result delivery race during asyncio event-loop shutdown and added a deterministic end-to-end regression test. |
 | [pydantic-settings #994](https://github.com/pydantic/pydantic-settings/pull/994) | Fixed empty JSON array parsing in CLI list arguments, with regression tests and documentation; refined through maintainer review to preserve mapping-union behavior. |
 | [isort #2690](https://github.com/PyCQA/isort/pull/2690) | Fixed Windows skip-path matching while retaining drive identity and native POSIX paths, incorporating the maintainer's literal-backslash fix and review refinements. |
@@ -53,7 +55,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
 | [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> Status snapshot: **2026-12-03**. Merged and in-review contributions are separated deliberately. Closed, superseded, or duplicate work is excluded from the public portfolio.
+> Status snapshot: **2026-12-04**. Merged and in-review contributions are separated deliberately. Closed, superseded, or duplicate work is excluded from the public portfolio.
 
 ## Selected Engineering & Research Work
 
