@@ -48,6 +48,12 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | [H2 Database #4344](https://github.com/h2database/h2database/pull/4344) | Fixed `SCRIPT` tool option placement and added command-line regression coverage. |
 | [Matplotlib #31664](https://github.com/matplotlib/matplotlib/pull/31664) | Clarified `markevery` float-spacing semantics in the public API documentation. |
 
+### Co-authored contribution merged upstream
+
+| Project | Contribution |
+| --- | --- |
+| [PyGithub #3646](https://github.com/PyGithub/PyGithub/pull/3646) | Restored request-body matching in VCR API replays. The maintainer integrated and extended my patch; the final [squash commit](https://github.com/PyGithub/PyGithub/commit/85c649b71657d8d9ec3a80d5855dc6fa59ad5dc5) retains my co-author credit. |
+
 ### Selected work in review
 
 | Project | Current status | Contribution |
@@ -55,7 +61,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
 | [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> Status snapshot: **2026-12-04**. Merged and in-review contributions are separated deliberately. Closed, superseded, or duplicate work is excluded from the public portfolio.
+> Status snapshot: **2026-12-06**. The 18 authored PR merges and the additional co-authored maintainer integration are listed separately from work still in review.
 
 ## Selected Engineering & Research Work
 
