@@ -20,7 +20,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 - Lanqiao Cup Python: **Provincial First Prize · National First Prize**
 - Focus: **AI Agent / Python SDK / backend engineering / applied AI**
 - **Three first-author manuscripts** currently under anonymous review
-- **18 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
+- **19 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, Nacos Python SDK, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
 - Open to **AI engineering, Python backend, and software engineering internships**
 
 ## Open Source Contributions
@@ -31,6 +31,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | --- | --- |
 | [OpenAI Agents SDK #4372](https://github.com/openai/openai-agents-python/pull/4372) | Added boundary validation and regression tests for non-positive audio channel counts. |
 | [Alibaba Cloud DashScope #260](https://github.com/dashscope/dashscope-sdk-python/pull/260) | Rejected non-finite Retry-After delays in synchronous, asynchronous, and streaming-handshake retries; preserved valid-header fallback and backoff behavior, with 20 new regression cases. |
+| [Nacos Python SDK #341](https://github.com/nacos-group/nacos-sdk-python/pull/341) | Bounded naming-cache filenames with full SHA-256 digests, preserved newest-content migration from legacy snapshots, and isolated disk-write failures from live subscriber notifications; verified 67 unit tests on Windows and three Linux Python versions, with upstream CI passing before merge. |
 | [PyGithub #3571](https://github.com/PyGithub/PyGithub/pull/3571) | Fixed installation repository listing with GitHub App user authentication, preserving installation-token behavior; added offline replay coverage for pagination and Enterprise-style URLs. |
 | [fsspec #2219](https://github.com/fsspec/filesystem_spec/pull/2219) | Fixed exclusive-end and EOF bounds in the memory-mapped read cache, preventing nonexistent cached blocks and empty/inverted backend ranges; added 42 regression/control cases. |
 | [fsspec #2194](https://github.com/fsspec/filesystem_spec/pull/2194) | Added independent cursors and access modes over shared memory-file buffers, enforcing read-only access while retaining live updates and transaction isolation; covered concurrent I/O, pickling, and exported-buffer compatibility through review. |
@@ -61,7 +62,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 | [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
 | [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> Status snapshot: **2026-12-06**. The 18 authored PR merges and the additional co-authored maintainer integration are listed separately from work still in review.
+> Status snapshot: **2026-12-10**. The 19 authored PR merges and the additional co-authored maintainer integration are listed separately from work still in review.
 
 ## Selected Engineering & Research Work
 
