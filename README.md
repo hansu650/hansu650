@@ -25,12 +25,20 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 
 ## Open Source Contributions
 
+### Alibaba Cloud DashScope · A failed job that looked like progress
+
+A fine-tuning or deployment job could fail even when the HTTP response was `200 OK`. The Python SDK treated the failure as a progress update. I traced the problem to how both clients parsed server-sent events (SSE) and fixed it in [#270](https://github.com/dashscope/dashscope-sdk-python/pull/270). The regression tests caught 14 failures on the original code. [All eight upstream test jobs passed](https://github.com/dashscope/dashscope-sdk-python/actions/runs/48991476742) after the fix.
+
+> “Thanks, @hansu650, for tracking down this **long-standing SSE bug** and adding regression tests for both the sync and async job streams.”
+>
+> — [lzsweb, DashScope maintainer, on merging #270](https://github.com/dashscope/dashscope-sdk-python/pull/270#issuecomment-7686136907)
+
 ### Merged upstream
 
 | Project | Contribution |
 | --- | --- |
 | [OpenAI Agents SDK #4372](https://github.com/openai/openai-agents-python/pull/4372) | Added boundary validation and regression tests for non-positive audio channel counts. |
-| [Alibaba Cloud DashScope #270](https://github.com/dashscope/dashscope-sdk-python/pull/270) | Fixed synchronous and asynchronous fine-tuning and deployment streams that reported terminal SSE errors as progress. Added regression tests for error handling and event boundaries, and fixed the Windows CI pip upgrade. |
+| [Alibaba Cloud DashScope #270](https://github.com/dashscope/dashscope-sdk-python/pull/270) | Fixed SSE parsing in both clients so `error` ends the stream and `error_count` does not. Added regression coverage for event boundaries and fixed the Windows CI pip upgrade. |
 | [Alibaba Cloud DashScope #260](https://github.com/dashscope/dashscope-sdk-python/pull/260) | Rejected non-finite Retry-After delays in synchronous, asynchronous, and streaming-handshake retries; preserved valid-header fallback and backoff behavior, with 20 new regression cases. |
 | [Nacos Python SDK #342](https://github.com/nacos-group/nacos-sdk-python/pull/342) | Prevented startup cache loading from overwriting live service updates. Added a regression test that pauses the disk read, delivers updates and verifies that only missing services are restored. |
 | [Nacos Python SDK #341](https://github.com/nacos-group/nacos-sdk-python/pull/341) | Bounded naming-cache filenames with full SHA-256 digests, preserved newest-content migration from legacy snapshots, and isolated disk-write failures from live subscriber notifications; verified 67 unit tests on Windows and three Linux Python versions, with upstream CI passing before merge. |
