@@ -20,7 +20,7 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 - Lanqiao Cup Python: **Provincial First Prize · National First Prize**
 - Focus: **AI Agent / Python SDK / backend engineering / applied AI**
 - **Three first-author manuscripts** currently under anonymous review
-- **22 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, Nacos Python SDK, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
+- **23 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, Nacos Python SDK, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
 - Open to **AI engineering, Python backend, and software engineering internships**
 
 ## Open Source Contributions
@@ -35,11 +35,18 @@ DashScope shipped the fix in [v2.1.7](https://github.com/dashscope/dashscope-sdk
 >
 > — [lzsweb, DashScope maintainer, on merging #270](https://github.com/dashscope/dashscope-sdk-python/pull/270#issuecomment-7686136907)
 
+### Alibaba Cloud DashScope · A connection leak before the first event
+
+Closing an unread app stream left the HTTP response open. Python skips a generator’s `finally` block if iteration never starts. In [#279](https://github.com/dashscope/dashscope-sdk-python/pull/279), I fixed both the synchronous and asynchronous clients and verified that a second request could complete with a pool limited to one connection.
+
+[All eight test jobs passed](https://github.com/dashscope/dashscope-sdk-python/actions/runs/51259789407/attempts/2). [Maintainer luk384090-cloud](https://github.com/dashscope/dashscope-sdk-python/pull/279#issuecomment-7982855152) thanked me for tracking down the leak and highlighted the risk of exhausting the connection pool.
+
 ### Merged upstream
 
 | Project | Contribution |
 | --- | --- |
 | [OpenAI Agents SDK #4372](https://github.com/openai/openai-agents-python/pull/4372) | Added boundary validation and regression tests for non-positive audio channel counts. |
+| [Alibaba Cloud DashScope #279](https://github.com/dashscope/dashscope-sdk-python/pull/279) | Released HTTP responses when callers close a stream before reading the first event. Added regression tests for unread and partially read streams in both clients. |
 | [Alibaba Cloud DashScope #270](https://github.com/dashscope/dashscope-sdk-python/pull/270) | Fixed SSE parsing in both clients so `error` ends the stream and `error_count` does not. Added regression coverage for event boundaries and fixed the Windows CI pip upgrade. |
 | [Alibaba Cloud DashScope #260](https://github.com/dashscope/dashscope-sdk-python/pull/260) | Rejected non-finite Retry-After delays in synchronous, asynchronous, and streaming-handshake retries; preserved valid-header fallback and backoff behavior, with 20 new regression cases. |
 | [Nacos Python SDK #342](https://github.com/nacos-group/nacos-sdk-python/pull/342) | Prevented startup cache loading from overwriting live service updates. Added a regression test that pauses the disk read, delivers updates and verifies that only missing services are restored. |
@@ -75,7 +82,7 @@ DashScope shipped the fix in [v2.1.7](https://github.com/dashscope/dashscope-sdk
 | [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
 | [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> As of **2026-12-23**, maintainers have merged 22 of my technical PRs. I also co-authored one additional merged PR.
+> As of **2026-12-23**, maintainers have merged 23 of my technical PRs. I also co-authored one additional merged PR.
 
 ## Selected Engineering & Research Work
 
