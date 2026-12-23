@@ -29,6 +29,8 @@ I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**.
 
 A fine-tuning or deployment job could fail even when the HTTP response was `200 OK`. The Python SDK treated the failure as a progress update. I traced the problem to how both clients parsed server-sent events (SSE) and fixed it in [#270](https://github.com/dashscope/dashscope-sdk-python/pull/270). The regression tests caught 14 failures on the original code. [All eight upstream test jobs passed](https://github.com/dashscope/dashscope-sdk-python/actions/runs/48991476742) after the fix.
 
+DashScope shipped the fix in [v2.1.7](https://github.com/dashscope/dashscope-sdk-python/releases/tag/v2.1.7) and [listed me among the release contributors](https://github.com/dashscope/dashscope-sdk-python/discussions/276).
+
 > “Thanks, @hansu650, for tracking down this **long-standing SSE bug** and adding regression tests for both the sync and async job streams.”
 >
 > — [lzsweb, DashScope maintainer, on merging #270](https://github.com/dashscope/dashscope-sdk-python/pull/270#issuecomment-7686136907)
@@ -73,7 +75,7 @@ A fine-tuning or deployment job could fail even when the HTTP response was `200 
 | [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
 | [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> Status snapshot: **2026-12-18**. The 22 authored PR merges and the additional co-authored maintainer integration are listed separately from work still in review.
+> As of **2026-12-23**, maintainers have merged 22 of my technical PRs. I also co-authored one additional merged PR.
 
 ## Selected Engineering & Research Work
 
