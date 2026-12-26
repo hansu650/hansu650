@@ -39,7 +39,7 @@ DashScope shipped the fix in [v2.1.7](https://github.com/dashscope/dashscope-sdk
 
 Closing an unread app stream left the HTTP response open. Python skips a generator’s `finally` block if iteration never starts. In [#279](https://github.com/dashscope/dashscope-sdk-python/pull/279), I fixed both the synchronous and asynchronous clients and verified that a second request could complete with a pool limited to one connection.
 
-[All eight test jobs passed](https://github.com/dashscope/dashscope-sdk-python/actions/runs/51259789407/attempts/2). [Maintainer luk384090-cloud](https://github.com/dashscope/dashscope-sdk-python/pull/279#issuecomment-7982855152) thanked me for tracking down the leak and highlighted the risk of exhausting the connection pool.
+[All eight test jobs passed](https://github.com/dashscope/dashscope-sdk-python/actions/runs/51259789407/attempts/2). DashScope shipped the fix in [v2.1.8](https://github.com/dashscope/dashscope-sdk-python/releases/tag/v2.1.8) and listed me among the contributors. [Maintainer luk384090-cloud](https://github.com/dashscope/dashscope-sdk-python/pull/279#issuecomment-7982855152) thanked me for tracking down the leak and highlighted the risk of exhausting the connection pool.
 
 ### Merged upstream
 
@@ -82,7 +82,7 @@ Closing an unread app stream left the HTTP response open. Python skips a generat
 | [browser-use #5457](https://github.com/browser-use/browser-use/pull/5457) | **Open · CLA signed** | Reported missing browser elements as action errors and added real-browser regression tests. |
 | [SQLAlchemy #13503](https://github.com/sqlalchemy/sqlalchemy/pull/13503) | **Open · Awaiting review** | Added per-statement `asyncpg_timeout` support with unit, integration, documentation, and changelog coverage. |
 
-> As of **2026-12-23**, maintainers have merged 23 of my technical PRs. I also co-authored one additional merged PR.
+> As of **2026-12-26**, maintainers have merged 23 of my technical PRs. I also co-authored one additional merged PR.
 
 ## Selected Engineering & Research Work
 
