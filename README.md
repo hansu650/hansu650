@@ -12,18 +12,33 @@
 
 </div>
 
+<div align="center">
+
+**[OpenAI Agents SDK for Python](https://github.com/openai/openai-agents-python) · Open-source contributor**  
+[Named in New Contributors for v0.21.0](https://github.com/openai/openai-agents-python/releases/tag/v0.21.0) · [Voice input fix #4372](https://github.com/openai/openai-agents-python/pull/4372)
+
+</div>
+
 ## About
 
-I am **Qin Tian**, a Software Engineering undergraduate at **Hubei University**. I build practical systems around **Python, AI Agent workflows, backend services, and machine learning**, and I use open-source contribution as an engineering discipline: reproduce the issue, make the smallest defensible patch, add regression coverage, and follow the change through review.
+I’m **Qin Tian**, a Software Engineering undergraduate at **Hubei University**. I build Python backends and AI agents. I’m especially interested in what happens when inputs are malformed, a stream stops early, or concurrent tasks finish out of order.
 
 - Major rank: **1st** · Academic average: **91.54 / 100**
 - Lanqiao Cup Python: **Provincial First Prize · National First Prize**
 - Focus: **AI Agent / Python SDK / backend engineering / applied AI**
 - **Three first-author manuscripts** currently under anonymous review
-- **23 external technical pull requests merged** across **OpenAI Agents SDK, Alibaba Cloud DashScope, Nacos Python SDK, PyGithub, fsspec, AnyIO, pydantic-settings, isort, Pydash, Hutool, PR-Agent, charset-normalizer, H2 Database, and Matplotlib**
+- **23 technical pull requests merged across 14 external projects**, plus one co-authored PR
 - Open to **AI engineering, Python backend, and software engineering internships**
 
 ## Open Source Contributions
+
+### OpenAI Agents SDK for Python · Reliable errors for voice applications
+
+The SDK lets developers build agents that call tools and hand work to other agents. My contribution focused on its voice pipeline.
+
+Passing zero or a negative number of channels to `AudioInput.to_audio_file()` reached Python’s WAV writer and raised `wave.Error`. In [#4372](https://github.com/openai/openai-agents-python/pull/4372), I added validation before WAV creation so applications can catch the SDK’s `UserError` consistently. I added regression cases for both inputs and preserved the existing checks for incomplete audio frames.
+
+**All 134 voice tests passed locally.** OpenAI shipped the fix and listed [@hansu650 under New Contributors in v0.21.0](https://github.com/openai/openai-agents-python/releases/tag/v0.21.0).
 
 ### Alibaba Cloud DashScope · A failed job that looked like progress
 
@@ -40,6 +55,22 @@ DashScope shipped the fix in [v2.1.7](https://github.com/dashscope/dashscope-sdk
 Closing an unread app stream left the HTTP response open. Python skips a generator’s `finally` block if iteration never starts. In [#279](https://github.com/dashscope/dashscope-sdk-python/pull/279), I fixed both the synchronous and asynchronous clients and verified that a second request could complete with a pool limited to one connection.
 
 [All eight test jobs passed](https://github.com/dashscope/dashscope-sdk-python/actions/runs/51259789407/attempts/2). DashScope shipped the fix in [v2.1.8](https://github.com/dashscope/dashscope-sdk-python/releases/tag/v2.1.8) and listed me among the contributors. [Maintainer luk384090-cloud](https://github.com/dashscope/dashscope-sdk-python/pull/279#issuecomment-7982855152) thanked me for tracking down the leak and highlighted the risk of exhausting the connection pool.
+
+### Release credits
+
+Seven projects named me in nine stable releases. The links below go to the projects’ own release notes.
+
+| Project | Release notes |
+| --- | --- |
+| OpenAI Agents SDK | [v0.21.0 · New Contributors](https://github.com/openai/openai-agents-python/releases/tag/v0.21.0) |
+| Alibaba Cloud DashScope | [v2.1.5](https://github.com/dashscope/dashscope-sdk-python/releases/tag/v2.1.5) · [v2.1.7](https://github.com/dashscope/dashscope-sdk-python/releases/tag/v2.1.7) · [v2.1.8](https://github.com/dashscope/dashscope-sdk-python/releases/tag/v2.1.8) |
+| Pydantic Settings | [v2.16.0 · New Contributors](https://github.com/pydantic/pydantic-settings/releases/tag/v2.16.0) |
+| AnyIO | [4.15.0](https://github.com/agronholm/anyio/releases/tag/4.15.0) |
+| PyGithub | [v2.11.0](https://github.com/PyGithub/PyGithub/releases/tag/v2.11.0) |
+| isort | [9.0.2](https://github.com/PyCQA/isort/releases/tag/9.0.2) |
+| PR-Agent | [v0.43.0](https://github.com/The-PR-Agent/pr-agent/releases/tag/v0.43.0) |
+
+Pydash also lists me in its [project contributors file](https://github.com/dgilland/pydash/blob/f1843bd5239f8396da75b97e227f5fae9fbe703a/AUTHORS.rst#L70).
 
 ### Merged upstream
 
